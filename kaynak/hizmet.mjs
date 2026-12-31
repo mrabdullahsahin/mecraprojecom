@@ -1,0 +1,18 @@
+// Simgeler: 24 birimlik çizim ızgarası, tek çizgi kalınlığı
+export const S={
+taslak:'M3 21l4-1L20 7l-3-3L4 17zM14 7l3 3M11 21h10',uygulama:'M3 5h18v14H3zM3 10h8v9M11 14h4M18 14h3',danisman:'M3 4h18v12H11l-5 4v-4H3zM8 12l4-5 4 5z',
+icmekan:'M3 19v-7h3v4h12v-4h3v7M6 12V8h12v4M3 21v-2M21 21v-2',peyzaj:'M12 21V11M12 14l-4-3M12 12l4-3M4 21h16M12 3a6 6 0 0 1 6 6c0 3-2 5-6 5s-6-2-6-5a6 6 0 0 1 6-6z',
+kentsel:'M3 21V10h5v11M8 21V4h7v17M15 21v-8h6v8M2 21h20M11 8h1M11 12h1M11 16h1',render:'M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.500l8 4.500 8-4.500M12 12v9',
+restorasyon:'M3 21h18M5 21V10M19 21V10M9 21v-6a3 3 0 0 1 6 0v6M3 10h18M4 7l8-4 8 4',rolove:'M2 8h20v8H2zM6 8v4M10 8v3M14 8v4M18 8v3',akustik:'M4 3v18M8 9c2 2 2 4 0 6M12 7c3 3 3 7 0 10M16 5c4 4 4 10 0 14',
+enerji:'M4 21V10l8-6 8 6v11zM13 9l-4 5h6l-4 5',detay:'M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM15 15l6 6M7 10h6M10 7v6',mobilya:'M7 3v10h10V3M7 13v8M17 13v8M7 7h10M5 13h14',
+beton:'M4 4h16v16H4zM7 7h10v10H7zM7 7l2 2M17 7l-2 2M7 17l2-2M17 17l-2-2',celik:'M4 4h16v3h-6.500v10H20v3H4v-3h6.500V7H4z',metraj:'M5 3h14v18H5zM8 7h8M8 11h3M8 15h3M14 11h2M14 15h2',
+maliyet:'M3 21h18M5 21v-5h4v5M10 21V11h4v10M15 21V6h4v15M4 9l6-4 3 2 6-5',tasarimuyg:'M3 21L12 3l9 18M7 13h10M12 3v4',tadilat:'M4 4h13v5H4zM17 6h3v6h-9v3M9 15h4v6H9z',takip:'M4 20h16M6 20V9l6-6 6 6v11M9 13l2 2 4-4',
+tesisat:'M3 12h4M17 12h4M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM8.500 8.500l7 7M15.500 8.500l-7 7',elkuyg:'M3 12h5l8-5M16 12h5M8 12v0M8 10.500v3M16 10.500v3',santiye:'M6 21V4h14M6 4L3 8h3M17 4v6M15 10h4v4h-4zM3 21h7M6 9l5-5',
+yg:'M8 21L11 3h2l3 18M5 8h14M6 12h12M9.500 15l5 4M14.500 15l-5 4M5 8v2M19 8v2',ictesisat:'M4 4h16v16H4zM9 11v2M15 11v2M12 4v3M8 8h8v8H8z',kompanzasyon:'M3 12h7M14 12h7M10 6v12M14 6v12',
+haberlesme:'M12 13v8M8 21h8M12 10a1.500 1.500 0 1 0 0 .1M8 14a6 6 0 0 1 0-8M16 6a6 6 0 0 1 0 8M5 17A10 10 0 0 1 5 3M19 3a10 10 0 0 1 0 14',aydinlatma:'M12 2v5M5 14a7 7 0 0 1 14 0zM12 17v4M7 17l-2 3M17 17l2 3',
+villa:'M3 21V12h9v9M12 21V6h9v15M2 12h10M11 6h11M15 10h3v4h-3zM6 15h3v6'};
+export const HIZMET=[
+{id:'mimari',ad:'Mimari',p:'İlk eskizden detay çizimine; konut, iç mekân, peyzaj ve kentsel tasarım.',l:[['taslak','Taslak proje'],['uygulama','Mimari uygulama projesi'],['danisman','Tasarım danışmanlığı'],['icmekan','İç mekân tasarımı'],['peyzaj','Peyzaj tasarımı'],['kentsel','Kentsel tasarım'],['render','3D görselleştirme, render'],['restorasyon','Restorasyon projesi'],['rolove','Rölöve ve ölçülendirme'],['akustik','Akustik proje'],['enerji','Enerji Kimlik Belgesi'],['detay','Detay çizimleri'],['mobilya','Mobilya ve aksesuar tasarımı']]},
+{id:'statik',ad:'Statik ve inşaat',p:'Taşıyıcı sistemin hesabı, işin maliyeti ve sahadaki uygulaması.',l:[['beton','Betonarme statik proje'],['celik','Çelik konstrüksiyon statik proje'],['metraj','Metraj ve hakediş hesapları'],['maliyet','Maliyet ve keşif hesapları'],['tasarimuyg','Tasarım uygulama işleri'],['tadilat','Tadilat ve onarım işleri'],['takip','İş takibi ve taşeronluk']]},
+{id:'elektrik',ad:'Elektrik',p:'Şantiye enerjisinden aydınlatmaya, projesi ve tesisatı.',l:[['tesisat','Elektrik tesisat projesi'],['elkuyg','Elektrik uygulama projesi'],['santiye','Şantiye elektrik projesi'],['yg','YG ve AG dağıtım şebekesi'],['ictesisat','İç tesisat projeleri'],['kompanzasyon','Kompanzasyon'],['haberlesme','Haberleşme ve telekomünikasyon'],['aydinlatma','Aydınlatma ve tesisat uygulama']]}];
+export const TUR=[['villa','Villa, müstakil ev','villa veya müstakil ev projesi'],['icmekan','İç mekân','iç mekân tasarımı'],['tadilat','Tadilat','tadilat'],['beton','Statik proje','statik proje'],['tesisat','Elektrik projesi','elektrik projesi'],['peyzaj','Peyzaj','peyzaj tasarımı']];
