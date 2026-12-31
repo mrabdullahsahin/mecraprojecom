@@ -1,0 +1,28 @@
+{
+  "ad": "Mecra Proje",
+  "adres": "https://mecraproje.com",
+  "baslik": "Mecra Proje | Konya Mimarlık, Proje ve Uygulama Ofisi",
+  "aciklama": "Konya’da mimari, statik ve elektrik projesi, iç mekân tasarımı ve saha uygulaması. Villa, müstakil ev ve iç mekân projelerimizi görün, projenizi anlatın.",
+  "telefon": ["+905078913738", "+905309942195"],
+  "telefonYazi": ["0507 891 37 38", "0530 994 21 95"],
+  "eposta": "iletisim@mecraproje.com",
+  "sokak": "Hacıkaymak Mah. Eski Sille Cad. No: 5/F",
+  "ilce": "Selçuklu",
+  "il": "Konya",
+  "harita": "https://maps.app.goo.gl/c3mUTKZV77TPDHhn8",
+  "kurulus": 2021,
+  "sosyal": {
+    "Instagram": "https://www.instagram.com/mecraproje/",
+    "LinkedIn": "https://linkedin.com/company/mecra-proje-tasarim-uygulama",
+    "Pinterest": "https://www.pinterest.jp/mecraproje/",
+    "YouTube": "https://www.youtube.com/channel/UCzKqpejn_635Mgh_ZYRyhAg/featured"
+  },
+  "ekip": [
+    ["mehmet", "Mehmet Şahin", "Mimar"],
+    ["ibrahim", "İbrahim Tarık Şen", "İnşaat Yüksek Mühendisi"],
+    ["mustafa", "Mustafa Abay", "Elektrik Elektronik Mühendisi"],
+    ["samed", "Samed Ekram Şen", "Mimar"],
+    ["ikbal", "Muhammet İkbal Özkan", "İnşaat Mühendisi, Mimar"]
+  ],
+  "referans": [["buhara", "Buhara İnegöl Köftecisi"], ["kontel", "Kontel"], ["mikronet", "Mikronet"], ["oztorun", "Öztorun"], ["rabel", "Rabel Yapı"]]
+}
