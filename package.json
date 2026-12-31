@@ -1,0 +1,14 @@
+{
+  "name": "mecraproje",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node yap.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
