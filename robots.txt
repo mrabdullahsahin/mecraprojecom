@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mecraproje.com/sitemap.xml
