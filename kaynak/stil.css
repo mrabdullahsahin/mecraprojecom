@@ -45,8 +45,8 @@ svg.i{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:square;strok
 .safha .a{margin-top:6px}
 .jalon{position:absolute;right:max(var(--g),calc((100vw - 1360px)/2 + var(--g)));top:50%;height:min(48vh,400px);transform:translateY(-50%);width:44px;color:var(--murekkep);transition:color .3s ease}
 .jalon.bz{color:#fff}
-.jalon .dk{position:absolute;right:0;top:0;bottom:0;width:9px;border:1px solid currentColor;background:#fff;overflow:hidden}
-.jalon .dk i{position:absolute;inset:0;background:repeating-linear-gradient(var(--jalon) 0 12.5%,#fff 12.5% 25%);transform-origin:top;clip-path:inset(0 0 100% 0)}
+.jalon .dk{position:absolute;right:0;top:0;bottom:0;width:9px;border:1px solid currentColor;background:rgb(127 137 142/.28);overflow:hidden}
+.jalon .dk i{position:absolute;inset:0;background:repeating-linear-gradient(var(--jalon) 0 calc(100%/9),#fff calc(100%/9) calc(200%/9));transform-origin:top;clip-path:inset(0 0 100% 0)}
 .jalon button{position:absolute;right:9px;border:0;background:none;padding:0 14px 0 0;height:44px;margin-top:-22px;cursor:pointer;font-size:15px;font-weight:600;white-space:nowrap}
 .jalon button span{display:block;padding:3px 9px;background:var(--kagit);color:#4b5458;transition:background-color .3s ease,color .3s ease}.jalon.bz button span{background:var(--gece);color:#c3cbd3}.jalon button[aria-current=true] span{background:var(--jalon);color:#fff}
 .jalon button::after{content:"";position:absolute;right:0;top:50%;width:9px;height:1px;background:currentColor}

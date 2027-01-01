@@ -110,10 +110,11 @@ function kamera(q){ // görselin ekrandaki yeri: x, y, en, boy
 // Metin ve menü rengi, o aşamanın görseli gelmeden değişmez
 const var_=()=>yuklu>=(p<.2?1:p<.74?2:3);
 function arayuz(){
+ if(p>=.42)arti.style.opacity=0;
  const g=1-yum(.07,.15,p);giris.style.opacity=g;giris.style.visibility=g>.01?'':'hidden';giris.style.transform=az?'':`translateY(${-(1-g)*40}px)`;
  for(const y of yazilar)y.e.classList.toggle('gor',p>y.a+.012&&p<y.z-.018&&var_());
  dol.style.clipPath=`inset(0 0 ${100-p*100}% 0)`;jal.classList.toggle('bz',p>.55&&var_());
- const s=p<.27?0:p<.53?1:2;dug.forEach((b,i)=>b.setAttribute('aria-current',i===s));
+ const s=p<.27?0:p<.53?1:p<.84?2:3;dug.forEach((b,i)=>b.setAttribute('aria-current',i===s));
  const r=hero.getBoundingClientRect(),of=document.getElementById('ofis').getBoundingClientRect().bottom>80,cik=r.bottom<H-4;ust.classList.toggle('acik',of&&(cik||(p>.55&&var_())));ust.classList.toggle('kara',of&&cik);ust.classList.toggle('dolu',!of)}
 let onceki=0,agir=0,kare=0;
 function ciz(t){

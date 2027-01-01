@@ -102,7 +102,7 @@ ${ust()}
 <div class="yazi safha kt" data-a=".26" data-z=".435"><strong><span>Tasarım</span></strong><p>Kütle, açıklıklar ve gölge. Malzeme seçilmeden önce yapının oranı oturur.</p></div>
 <div class="yazi safha" data-a=".545" data-z=".72"><strong><span>Uygulama</span></strong><p>Saha işlerini en ince ayrıntısına kadar aynı ekip yürütür.</p></div>
 <div class="yazi safha" data-a=".84" data-z="2"><strong><span>${heroP.m2} m²</span></strong><p>${e(heroP.ad)}, ${heroP.yil}. Yayla iklimine göre tasarlandı.</p><a class="a" href="${adres(heroP)}">Bu projeyi inceleyin</a></div>
-<div class="jalon" role="group" aria-label="Aşamalar"><div class="dk"><i></i></div>${[['Proje',0],['Tasarım',.38],['Uygulama',.64]].map(([a,y])=>`<button type="button" aria-label="${a} aşamasına git" data-p="${y}" style="top:${y*100}%"><span>${a}</span></button>`).join('')}</div>
+<div class="jalon" role="group" aria-label="Aşamalar"><div class="dk"><i></i></div>${[['Proje',0],['Tasarım',.38],['Uygulama',.64],['Teslim',1]].map(([a,y])=>`<button type="button" aria-label="${a} aşamasına git" data-p="${y}" style="top:${y*100}%"><span>${a}</span></button>`).join('')}</div>
 </div></section>
 <section class="ofis" id="ofis"><div class="w">
 <div><h2>${N.kurulus}’de mimar ve mühendisler tarafından kuruldu.</h2>
