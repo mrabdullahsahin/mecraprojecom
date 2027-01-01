@@ -10,7 +10,8 @@ precision highp float;out vec4 o;
 uniform sampler2D gun,cizgi,derin,gok,maket,orgu,gece,loda,lfener,lust;uniform vec2 R;uniform vec4 K;uniform vec2 M;
 uniform vec4 T;uniform float ta;uniform float ciz,mk,yp,gc,yn,itki,dp;
 const float AS=2200./1332.;const vec3 KAG=vec3(.910,.922,.918),MUR=vec3(.137,.157,.169),JAL=vec3(.812,.227,.133);
-vec3 isikAl(sampler2D s,vec2 t,float k){return pow(texture(s,t).rgb,vec3(2.2))*k;}
+float bl;vec3 al(sampler2D s,vec2 t){vec3 a=texture(s,t).rgb;if(bl>0.){vec3 b=vec3(0.);for(int i=-2;i<3;i++)b+=textureLod(s,vec2(clamp(t.x+float(i)*.11,.02,.98),t.y<.5?.001:.999),6.).rgb;a=mix(a,b*.2,bl);}return a;}
+vec3 isikAl(sampler2D s,vec2 t,float k){return pow(al(s,t),vec3(2.2))*k;}
 float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float dogru(vec2 p,vec2 a,vec2 b){a/=vec2(1500.,908.);b/=vec2(1500.,908.);a.x*=AS;b.x*=AS;p.x*=AS;vec2 d=normalize(b-a);return abs(dot(p-a,vec2(-d.y,d.x)));}
 void main(){
@@ -19,7 +20,9 @@ void main(){
  float dr=texture(derin,clamp(u,0.,1.)).r;
  vec2 v=u-(dr-.55)*(M+(u-vec2(.40,.62))*itki);
  vec2 t=clamp(v,.001,.999);
- float sk=texture(gok,t).r,ln=1.-texture(cizgi,t).r,ml=texture(maket,t).r;vec3 g=texture(gun,t).rgb;
+ // dikey ekran: gorselin ustu ve alti bulanik gok ve zeminle uzar
+ float dik=step(R.x,R.y*.9);bl=dik*max(1.-smoothstep(0.,.075,v.y),smoothstep(.93,.995,v.y));
+ float sk=texture(gok,t).r,ln=1.-texture(cizgi,t).r,ml=texture(maket,t).r;vec3 g=al(gun,t);
  vec2 kn=smoothstep(vec2(0.),vec2(.13,.10),v)*smoothstep(vec2(0.),vec2(.13,.06),1.-v);float ke=kn.x*kn.y;
  // cizim: cati tepesinden disari dogru
  float dd=length((v-vec2(.383,.085))*vec2(1.25,.95));
@@ -60,8 +63,9 @@ void main(){
  yc=mix(yc,n,step(.0001,gc));
  c=mix(c,yc,y1);
  // yazi icin zemin
- float pr=px.y/R.y;float kr=smoothstep(.45,1.,pr)*smoothstep(1.,.25,px.x/R.x*min(1.,R.x/R.y));
+ float pr=px.y/R.y;float kr=(1.-dik)*smoothstep(.45,1.,pr)*smoothstep(1.,.25,px.x/R.x*min(1.,R.x/R.y));
  c*=1.-(.68-.18*smoothstep(.4,1.,gc))*kr*smoothstep(.35,.9,yp)-.50*smoothstep(.18,0.,pr)*smoothstep(.52,.72,yp);
+ c=mix(c,vec3(.051,.071,.106),dik*.94*smoothstep(.90,1.22,v.y)*y1);
  c+=(h(gl_FragCoord.xy*.731)-.5)/255.*1.6;o=vec4(c,1.);}`;
 const yazilar=[...document.querySelectorAll('.safha')].map(e=>({e,a:+e.dataset.a,z:+e.dataset.z})),giris=document.querySelector('.giris'),jal=document.querySelector('.jalon'),dol=jal.querySelector('i'),dug=[...jal.querySelectorAll('button')];
 let yuklu=0,gl=null;
@@ -96,16 +100,20 @@ async function hazirla(){
  const once=scrollY>40?2:0;await adim(once);hazir=true;basla=performance.now();cv.classList.add('hz');olc();iste();
  const gerisi=()=>adim(2);if(scrollY>40)gerisi();else{['scroll','pointerdown','pointermove','keydown','touchstart'].forEach(t=>addEventListener(t,gerisi,{once:true,passive:true}));setTimeout(gerisi,3500)}}catch(e){console.warn(e);yedek()}}
 cv.addEventListener('webglcontextlost',e=>{if(yd)return;e.preventDefault();hazir=false;vardi=0});cv.addEventListener('webglcontextrestored',()=>hazirla());
-let OLC=1,W=1,H=1,D=1,kutu=[0,0,0,0];
-function olc(){D=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.75)*OLC;W=sahne.clientWidth;H=sahne.clientHeight;cv.width=Math.round(W*D);cv.height=Math.round(H*D);kutu=[giris.offsetLeft,giris.offsetTop,giris.offsetLeft+giris.offsetWidth*(W<700?1:.86),giris.offsetTop+giris.offsetHeight];oku();iste()}
+let OLC=1,W=1,H=1,D=1,kutu=[0,0,0,0],jalUst=0,jalGizli=false;
+function olc(){D=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.75)*OLC;W=sahne.clientWidth;H=sahne.clientHeight;cv.width=Math.round(W*D);cv.height=Math.round(H*D);kutu=[giris.offsetLeft,giris.offsetTop,giris.offsetLeft+giris.offsetWidth*(W<700?1:.86),giris.offsetTop+giris.offsetHeight];jalUst=jal.offsetTop-12;jalGizli=W/H<.9&&jalUst-kutu[3]<W*.6;oku();iste()}
 function oku(){hp=kis(-hero.getBoundingClientRect().top/(hero.offsetHeight-H))}
 function kamera(q){ // görselin ekrandaki yeri: x, y, en, boy
  const AS=2200/1332,dar=W/H<.9;
- const w0=dar?W*(W>600?1.22:1.5):Math.min(W*.86,H*1.30),h0=w0/AS;
- const a={x:dar?W*.5-w0*.44:Math.min(W-w0*.97,W*.62-w0*.40),y:H-h0*(dar?1.10:.985),w:w0};
- const w1=Math.max(W,H*AS)*1.03,fx=dar?.40:.44,b={x:kis(W*.5-w1*fx,W-w1,0),y:(H-w1/AS)*.62,w:w1};
- const w2=w1*(dar?1.10:1.17),c={x:kis(W*.5-w2*(dar?.42:.43),W-w2,0),y:kis(H*.60-w2/AS*.60,H-w2/AS,0),w:w2};
- const t=yum(.09,.42,q),s=yum(.42,1,q),m=(k)=>{const i=a[k]+(b[k]-a[k])*t;return i+(c[k]-b[k])*s};
+ const t=yum(.09,.42,q),s=yum(.42,1,q);
+ if(dar){ // evin tamamı ekrana sığar: önce giriş yazısının altında, sonra menü ile çubuğun arasında durur
+  const k=W*(1.16+.03*t+.04*s),h=k/AS,orta=(u,a)=>u+Math.max(-h*.05,(a-u-h)/2),y0=orta(kutu[3],jalGizli?H:jalUst),y1=orta(72,jalUst);
+  return[W*.5-k*.45,y0+(y1-y0)*t,k,h]}
+ const w0=Math.min(W*.86,H*1.30),h0=w0/AS;
+ const a={x:Math.min(W-w0*.97,W*.62-w0*.40),y:H-h0*.985,w:w0};
+ const w1=Math.max(W,H*AS)*1.03,fx=.44,b={x:kis(W*.5-w1*fx,W-w1,0),y:(H-w1/AS)*.62,w:w1};
+ const w2=w1*1.17,c={x:kis(W*.5-w2*.43,W-w2,0),y:kis(H*.60-w2/AS*.60,H-w2/AS,0),w:w2};
+ const m=(k)=>{const i=a[k]+(b[k]-a[k])*t;return i+(c[k]-b[k])*s};
  const w=m('w');return[m('x'),m('y'),w,w/AS]}
 // Metin ve menü rengi, o aşamanın görseli gelmeden değişmez
 const var_=()=>yuklu>=(p<.2?1:p<.74?2:3);
@@ -113,7 +121,7 @@ function arayuz(){
  if(p>=.42)arti.style.opacity=0;
  const g=1-yum(.07,.15,p);giris.style.opacity=g;giris.style.visibility=g>.01?'':'hidden';giris.style.transform=az?'':`translateY(${-(1-g)*40}px)`;
  for(const y of yazilar)y.e.classList.toggle('gor',p>y.a+.012&&p<y.z-.018&&var_());
- dol.style.clipPath=`inset(0 0 ${100-p*100}% 0)`;jal.classList.toggle('bz',p>.55&&var_());
+ dol.style.clipPath=`inset(0 0 ${100-p*100}% 0)`;jal.classList.toggle('bz',p>(W/H<.9?.49:.55)&&var_());jal.classList.toggle('bas',jalGizli&&p<.1);
  const s=p<.27?0:p<.53?1:p<.84?2:3;dug.forEach((b,i)=>b.setAttribute('aria-current',i===s));
  const r=hero.getBoundingClientRect(),of=document.getElementById('ofis').getBoundingClientRect().bottom>80,cik=r.bottom<H-4;ust.classList.toggle('acik',of&&(cik||(p>.55&&var_())));ust.classList.toggle('kara',of&&cik);ust.classList.toggle('dolu',!of)}
 let onceki=0,agir=0,kare=0;
