@@ -1,67 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://mecraproje.com/</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/index.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/contact.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/about.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/team.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/projects.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/content/projects/altinekin-guvercinlik-yazlik-konut-projesi.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/content/projects/altinekin-guvercinlik-mustakil-ev-projesi.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/content/projects/mikronet-karbon-ic-mekan-tasarim-projesi.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/content/projects/cayirbagi-ultra-luks-villa-projesi.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mecraproje.com/content/projects/bayram-bag-evi-projesi.html</loc>
-  <lastmod>2022-06-25T15:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://mecraproje.com/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://mecraproje.com/content/projects/y-lojistik-villa-projesi.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://mecraproje.com/img/p/y-lojistik-villa-projesi-1-1600.webp</image:loc></image:image></url>
+<url><loc>https://mecraproje.com/content/projects/altinekin-guvercinlik-yazlik-konut-projesi.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://mecraproje.com/img/p/altinekin-guvercinlik-yazlik-konut-projesi-1-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/altinekin-guvercinlik-yazlik-konut-projesi-2-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/altinekin-guvercinlik-yazlik-konut-projesi-3-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/altinekin-guvercinlik-yazlik-konut-projesi-4-1600.webp</image:loc></image:image></url>
+<url><loc>https://mecraproje.com/content/projects/sedat-yazgan-mustakil-konut-projesi.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://mecraproje.com/img/p/sedat-yazgan-mustakil-konut-projesi-1-1600.webp</image:loc></image:image></url>
+<url><loc>https://mecraproje.com/content/projects/cayirbagi-ultra-luks-villa-projesi.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://mecraproje.com/img/p/cayirbagi-ultra-luks-villa-projesi-1-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/cayirbagi-ultra-luks-villa-projesi-2-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/cayirbagi-ultra-luks-villa-projesi-3-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/cayirbagi-ultra-luks-villa-projesi-4-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/cayirbagi-ultra-luks-villa-projesi-5-1600.webp</image:loc></image:image></url>
+<url><loc>https://mecraproje.com/content/projects/bayram-bag-evi-projesi.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://mecraproje.com/img/p/bayram-bag-evi-projesi-1-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/bayram-bag-evi-projesi-2-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/bayram-bag-evi-projesi-3-1600.webp</image:loc></image:image></url>
+<url><loc>https://mecraproje.com/content/projects/altinekin-guvercinlik-mustakil-ev-projesi.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://mecraproje.com/img/p/altinekin-guvercinlik-mustakil-ev-projesi-1-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/altinekin-guvercinlik-mustakil-ev-projesi-2-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/altinekin-guvercinlik-mustakil-ev-projesi-3-1600.webp</image:loc></image:image></url>
+<url><loc>https://mecraproje.com/content/projects/mikronet-karbon-ic-mekan-tasarim-projesi.html</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://mecraproje.com/img/p/mikronet-karbon-ic-mekan-tasarim-projesi-1-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/mikronet-karbon-ic-mekan-tasarim-projesi-2-1600.webp</image:loc></image:image><image:image><image:loc>https://mecraproje.com/img/p/mikronet-karbon-ic-mekan-tasarim-projesi-3-1600.webp</image:loc></image:image></url>
 </urlset>
