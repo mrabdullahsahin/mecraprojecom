@@ -32,6 +32,8 @@ Kaydırma ilerlemesi (`p`, 0-1) bütün sahneyi yönetir. Aşamalar üç yerde t
 
 Jalon çubuğu dokuz şerittir, kırmızıyla başlar ve kırmızıyla biter. Gelinmeyen kısım yarı saydam kalır; beyaz yapılırsa dolan kısımdan ayırt edilmez.
 
+Dikey ekranlarda (en/boy 9/10'dan küçük) ayrı bir düzen çalışır: ev bütün olarak görünür, metin sol altta, etiketli çubuk sağ altta durur. Kamerası `kamera()` içindeki `dar` dalıdır, stili `stil.css` sonundaki `max-aspect-ratio:9/10` bloğudur. Görselin üstü ve altı gölgelendiricide (shader) gök ve zeminle uzatılır. Hero değişikliklerini 320, 390 ve 768 px genişlikte de deneyin.
+
 WebGL2 olmayan ya da yavaş cihazlarda hazır görsellerle çalışan yedek sürüm devreye girer. Hero değişikliklerinde onu da düşünün. Adrese `?gl=1` eklemek yavaş cihaz denetimlerini atlayıp WebGL sürümünü dener.
 
 ## Git
